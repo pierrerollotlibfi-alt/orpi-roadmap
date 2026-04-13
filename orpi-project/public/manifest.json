@@ -1,0 +1,25 @@
+{
+  "short_name": "ORPI Déclic",
+  "name": "TEAM ORPI DECLIC IMMO — Pilotage",
+  "description": "Application de pilotage commercial ORPI Déclic Immo Amiens",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1D3557",
+  "theme_color": "#1D3557",
+  "lang": "fr"
+}
